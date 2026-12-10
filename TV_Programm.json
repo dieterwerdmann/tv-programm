@@ -1,14 +1,14 @@
 ﻿{
-    "Aktualisiert":  "2026-12-10T04:47:44",
+    "Aktualisiert":  "2026-12-10T16:44:14",
     "ZeitraumVon":  "2026-12-10T00:00:00",
     "ZeitraumBis":  "2026-12-12T00:00:00",
-    "Anzahl":  1860,
+    "Anzahl":  1871,
     "Sendungen":  [
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-09T22:15:00",
-                          "Ende":  "2026-12-10T00:15:00",
+                          "Ende":  "2026-12-10T00:20:00",
                           "Sendung":  "Feuer, Wasser, Erde, Luft - Retter in ihrem Element"
                       },
                       {
@@ -28,9 +28,16 @@
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "WELT HD",
-                          "Beginn":  "2026-12-09T23:05:00",
-                          "Ende":  "2026-12-10T00:50:00",
+                          "Beginn":  "2026-12-09T23:00:00",
+                          "Ende":  "2026-12-10T00:45:00",
                           "Sendung":  "Auf Fangfahrt - Der Hochseetrawler"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-09T23:05:00",
+                          "Ende":  "2026-12-10T00:05:00",
+                          "Sendung":  "Fähren - Wo jede Minute zählt"
                       },
                       {
                           "Art":  "Spielfilm",
@@ -42,9 +49,16 @@
                       {
                           "Art":  "Serie",
                           "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-09T23:05:00",
+                          "Beginn":  "2026-12-09T23:10:00",
                           "Ende":  "2026-12-10T00:05:00",
                           "Sendung":  "Dr. House"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "TLC",
+                          "Beginn":  "2026-12-09T23:10:00",
+                          "Ende":  "2026-12-10T00:10:00",
+                          "Sendung":  "Evil - Gesichter des Bösen"
                       },
                       {
                           "Art":  "Krimi",
@@ -80,13 +94,6 @@
                           "Beginn":  "2026-12-09T23:15:00",
                           "Ende":  "2026-12-10T00:15:00",
                           "Sendung":  "The Last Woodsmen - Holzfäller am Limit"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "TLC",
-                          "Beginn":  "2026-12-09T23:15:00",
-                          "Ende":  "2026-12-10T00:15:00",
-                          "Sendung":  "Evil - Gesichter des Bösen"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -155,15 +162,29 @@
                           "Art":  "Krimi",
                           "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-09T23:50:00",
-                          "Ende":  "2026-12-10T00:35:00",
+                          "Ende":  "2026-12-10T00:40:00",
                           "Sendung":  "Blue Bloods - Crime Scene New York"
+                      },
+                      {
+                          "Art":  "Spielfilm",
+                          "Sender":  "TELE 5 HD",
+                          "Beginn":  "2026-12-09T23:55:00",
+                          "Ende":  "2026-12-10T01:35:00",
+                          "Sendung":  "Patient Zero"
                       },
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-10T00:00:00",
-                          "Ende":  "2026-12-10T01:35:00",
+                          "Ende":  "2026-12-10T01:40:00",
                           "Sendung":  "Auf Fangfahrt - Der Hochseetrawler"
+                      },
+                      {
+                          "Art":  "Krimi",
+                          "Sender":  "SWR BW HD",
+                          "Beginn":  "2026-12-10T00:00:00",
+                          "Ende":  "2026-12-10T01:30:00",
+                          "Sendung":  "Zeit zu Beten. Ein Krimi aus Passau"
                       },
                       {
                           "Art":  "Spielfilm",
@@ -362,13 +383,6 @@
                           "Sendung":  "auslandsjournal - die doku"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "SWR BW HD",
-                          "Beginn":  "2026-12-10T01:00:00",
-                          "Ende":  "2026-12-10T02:35:00",
-                          "Sendung":  "Brokenwood - Mord in Neuseeland"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "HGTV HD",
                           "Beginn":  "2026-12-10T01:00:00",
@@ -455,8 +469,8 @@
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "3sat HD",
-                          "Beginn":  "2026-12-10T01:30:00",
-                          "Ende":  "2026-12-10T01:55:00",
+                          "Beginn":  "2026-12-10T01:29:00",
+                          "Ende":  "2026-12-10T01:57:00",
                           "Sendung":  "Liebe inklusive - Über Behinderung und Partnerschaft"
                       },
                       {
@@ -475,6 +489,13 @@
                       },
                       {
                           "Art":  "Krimi",
+                          "Sender":  "SWR BW HD",
+                          "Beginn":  "2026-12-10T01:30:00",
+                          "Ende":  "2026-12-10T03:00:00",
+                          "Sendung":  "Brokenwood - Mord in Neuseeland"
+                      },
+                      {
+                          "Art":  "Krimi",
                           "Sender":  "zdf_neo HD",
                           "Beginn":  "2026-12-10T01:30:00",
                           "Ende":  "2026-12-10T02:15:00",
@@ -486,13 +507,6 @@
                           "Beginn":  "2026-12-10T01:30:00",
                           "Ende":  "2026-12-10T03:05:00",
                           "Sendung":  "The Boogeyman"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-10T01:35:00",
-                          "Ende":  "2026-12-10T02:30:00",
-                          "Sendung":  "Geheimnisvoller Bodensee - Auf der Jagd nach Schiffen und Schätzen"
                       },
                       {
                           "Art":  "Krimi",
@@ -521,6 +535,13 @@
                           "Beginn":  "2026-12-10T01:35:00",
                           "Ende":  "2026-12-10T03:05:00",
                           "Sendung":  "Die Büffel sind los!"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-10T01:40:00",
+                          "Ende":  "2026-12-10T02:30:00",
+                          "Sendung":  "Geheimnisvoller Bodensee - Auf der Jagd nach Schiffen und Schätzen"
                       },
                       {
                           "Art":  "Krimi",
@@ -1044,7 +1065,7 @@
                           "Art":  "Dokumentation",
                           "Sender":  "ZDF HD",
                           "Beginn":  "2026-12-10T03:40:00",
-                          "Ende":  "2026-12-10T04:25:00",
+                          "Ende":  "2026-12-10T04:20:00",
                           "Sendung":  "Heimweh - Sachsen-Anhalt mit Alexander Prinz"
                       },
                       {
@@ -1176,9 +1197,16 @@
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "3sat HD",
-                          "Beginn":  "2026-12-10T04:15:00",
+                          "Beginn":  "2026-12-10T04:14:00",
                           "Ende":  "2026-12-10T05:45:00",
                           "Sendung":  "Winterreise zum Polarkreis"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "SWR BW HD",
+                          "Beginn":  "2026-12-10T04:15:00",
+                          "Ende":  "2026-12-10T04:25:00",
+                          "Sendung":  "Reisetipp Südwest"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -1202,18 +1230,18 @@
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "ZDF HD",
+                          "Beginn":  "2026-12-10T04:20:00",
+                          "Ende":  "2026-12-10T05:05:00",
+                          "Sendung":  "Heimweh - Sachsen-Anhalt mit Alexander Prinz"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "HGTV HD",
                           "Beginn":  "2026-12-10T04:20:00",
                           "Ende":  "2026-12-10T04:40:00",
                           "Sendung":  "Jackpot! - Hauptpreis Traumhaus"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "ZDF HD",
-                          "Beginn":  "2026-12-10T04:25:00",
-                          "Ende":  "2026-12-10T05:10:00",
-                          "Sendung":  "Heimweh - Sachsen-Anhalt mit Alexander Prinz"
                       },
                       {
                           "Art":  "Krimi",
@@ -1429,8 +1457,8 @@
                           "Art":  "Dokumentation",
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-10T05:15:00",
-                          "Ende":  "2026-12-10T05:30:00",
-                          "Sendung":  "Dokumentation"
+                          "Ende":  "2026-12-10T05:20:00",
+                          "Sendung":  "Verlorenes Paradies"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -1489,6 +1517,13 @@
                           "Sendung":  "ntv Wissen"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "phoenix",
+                          "Beginn":  "2026-12-10T05:20:00",
+                          "Ende":  "2026-12-10T05:30:00",
+                          "Sendung":  "Barriere der Speere"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "RTL Deutschland HD",
                           "Beginn":  "2026-12-10T05:20:00",
@@ -1499,7 +1534,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T05:20:00",
-                          "Ende":  "2026-12-10T05:45:00",
+                          "Ende":  "2026-12-10T05:30:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -1564,6 +1599,13 @@
                           "Beginn":  "2026-12-10T05:30:00",
                           "Ende":  "2026-12-10T09:00:00",
                           "Sendung":  "ZDF-Morgenmagazin"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T05:30:00",
+                          "Ende":  "2026-12-10T05:50:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -1643,13 +1685,6 @@
                           "Sendung":  "Kurzstrecke mit Pierre M. Krause"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T05:45:00",
-                          "Ende":  "2026-12-10T06:10:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
-                      },
-                      {
                           "Art":  "Dokumentation",
                           "Sender":  "hr-fernsehen HD",
                           "Beginn":  "2026-12-10T05:50:00",
@@ -1662,6 +1697,13 @@
                           "Beginn":  "2026-12-10T05:50:00",
                           "Ende":  "2026-12-10T06:40:00",
                           "Sendung":  "Im Namen des Gesetzes"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T05:50:00",
+                          "Ende":  "2026-12-10T06:15:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Krimi",
@@ -1784,13 +1826,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T06:10:00",
-                          "Ende":  "2026-12-10T06:40:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "ONE HD",
                           "Beginn":  "2026-12-10T06:10:00",
                           "Ende":  "2026-12-10T06:55:00",
@@ -1814,8 +1849,15 @@
                           "Art":  "Krimi",
                           "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-10T06:15:00",
-                          "Ende":  "2026-12-10T07:05:00",
+                          "Ende":  "2026-12-10T07:00:00",
                           "Sendung":  "CSI: New York"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T06:15:00",
+                          "Ende":  "2026-12-10T06:40:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -1940,7 +1982,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T06:40:00",
-                          "Ende":  "2026-12-10T07:00:00",
+                          "Ende":  "2026-12-10T07:05:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -2014,11 +2056,11 @@
                           "Sendung":  "Welt der Wunder Classics"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-10T07:00:00",
-                          "Ende":  "2026-12-10T07:30:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
+                          "Ende":  "2026-12-10T07:55:00",
+                          "Sendung":  "CSI: New York"
                       },
                       {
                           "Art":  "Serie",
@@ -2042,18 +2084,18 @@
                           "Sendung":  "Heimatleuchten"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-10T07:05:00",
-                          "Ende":  "2026-12-10T08:00:00",
-                          "Sendung":  "CSI: New York"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-10T07:05:00",
                           "Ende":  "2026-12-10T08:00:00",
                           "Sendung":  "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 17"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T07:05:00",
+                          "Ende":  "2026-12-10T07:30:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -2101,7 +2143,7 @@
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-10T07:20:00",
-                          "Ende":  "2026-12-10T07:35:00",
+                          "Ende":  "2026-12-10T07:45:00",
                           "Sendung":  "Lauras Stern"
                       },
                       {
@@ -2183,13 +2225,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "KiKa HD",
-                          "Beginn":  "2026-12-10T07:35:00",
-                          "Ende":  "2026-12-10T07:45:00",
-                          "Sendung":  "Lauras Stern"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "WDR Fernsehen",
                           "Beginn":  "2026-12-10T07:35:00",
                           "Ende":  "2026-12-10T08:20:00",
@@ -2252,6 +2287,13 @@
                           "Sendung":  "Löwenzahn Classics"
                       },
                       {
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
+                          "Beginn":  "2026-12-10T07:55:00",
+                          "Ende":  "2026-12-10T08:45:00",
+                          "Sendung":  "CSI: Den Tätern auf der Spur"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "ARD-alpha HD",
                           "Beginn":  "2026-12-10T07:55:00",
@@ -2262,7 +2304,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T07:55:00",
-                          "Ende":  "2026-12-10T08:25:00",
+                          "Ende":  "2026-12-10T08:20:00",
                           "Sendung":  "DORA"
                       },
                       {
@@ -2287,13 +2329,6 @@
                           "Sendung":  "Welt der Wunder Classics"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-10T08:00:00",
-                          "Ende":  "2026-12-10T08:45:00",
-                          "Sendung":  "CSI: Den Tätern auf der Spur"
-                      },
-                      {
                           "Art":  "Spielfilm",
                           "Sender":  "DF1 HD",
                           "Beginn":  "2026-12-10T08:00:00",
@@ -2304,7 +2339,7 @@
                           "Art":  "Serie",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-10T08:00:00",
-                          "Ende":  "2026-12-10T08:55:00",
+                          "Ende":  "2026-12-10T08:50:00",
                           "Sendung":  "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 18"
                       },
                       {
@@ -2395,14 +2430,14 @@
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-10T08:25:00",
-                          "Ende":  "2026-12-10T08:45:00",
+                          "Ende":  "2026-12-10T08:35:00",
                           "Sendung":  "Meine Freundin Conni"
                       },
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-10T08:30:00",
-                          "Ende":  "2026-12-10T09:00:00",
+                          "Ende":  "2026-12-10T13:00:00",
                           "Sendung":  "Phoenix vor Ort"
                       },
                       {
@@ -2428,6 +2463,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "KiKa HD",
+                          "Beginn":  "2026-12-10T08:35:00",
+                          "Ende":  "2026-12-10T08:45:00",
+                          "Sendung":  "Meine Freundin Conni"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "ProSieben MAXX HD",
                           "Beginn":  "2026-12-10T08:35:00",
                           "Ende":  "2026-12-10T09:30:00",
@@ -2444,7 +2486,7 @@
                           "Art":  "Krimi",
                           "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-10T08:45:00",
-                          "Ende":  "2026-12-10T09:35:00",
+                          "Ende":  "2026-12-10T09:30:00",
                           "Sendung":  "CSI"
                       },
                       {
@@ -2476,6 +2518,13 @@
                           "Sendung":  "Elefant, Tiger \u0026 Co."
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-10T08:50:00",
+                          "Ende":  "2026-12-10T09:50:00",
+                          "Sendung":  "Crashtest Extrem: Das Experiment"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T08:50:00",
@@ -2502,13 +2551,6 @@
                           "Beginn":  "2026-12-10T08:55:00",
                           "Ende":  "2026-12-10T09:55:00",
                           "Sendung":  "Hamid\u0027s Challenge - Supercars \u0026 Seitenstraßen"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-10T08:55:00",
-                          "Ende":  "2026-12-10T09:50:00",
-                          "Sendung":  "Crashtest Extrem: Das Experiment"
                       },
                       {
                           "Art":  "Serie",
@@ -2633,7 +2675,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T09:15:00",
-                          "Ende":  "2026-12-10T09:45:00",
+                          "Ende":  "2026-12-10T09:40:00",
                           "Sendung":  "Paw Patrol"
                       },
                       {
@@ -2700,6 +2742,13 @@
                           "Sendung":  "Familien im Brennpunkt"
                       },
                       {
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
+                          "Beginn":  "2026-12-10T09:35:00",
+                          "Ende":  "2026-12-10T10:30:00",
+                          "Sendung":  "CSI"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-10T09:35:00",
@@ -2721,11 +2770,11 @@
                           "Sendung":  "ntv Wirtschaft"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T09:40:00",
-                          "Ende":  "2026-12-10T10:35:00",
-                          "Sendung":  "CSI"
+                          "Ende":  "2026-12-10T10:00:00",
+                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -2747,13 +2796,6 @@
                           "Beginn":  "2026-12-10T09:45:00",
                           "Ende":  "2026-12-10T10:10:00",
                           "Sendung":  "Tinka und die Königsspiele"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T09:45:00",
-                          "Ende":  "2026-12-10T10:10:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -2841,6 +2883,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T10:00:00",
+                          "Ende":  "2026-12-10T10:15:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "RTL Deutschland HD",
                           "Beginn":  "2026-12-10T10:00:00",
                           "Ende":  "2026-12-10T11:00:00",
@@ -2897,13 +2946,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T10:10:00",
-                          "Ende":  "2026-12-10T10:35:00",
-                          "Sendung":  "Die Patrick Star Show"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "Sixx HD",
                           "Beginn":  "2026-12-10T10:10:00",
                           "Ende":  "2026-12-10T11:05:00",
@@ -2929,6 +2971,13 @@
                           "Beginn":  "2026-12-10T10:15:00",
                           "Ende":  "2026-12-10T11:00:00",
                           "Sendung":  "Der kleine Rabe Socke"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T10:15:00",
+                          "Ende":  "2026-12-10T10:40:00",
+                          "Sendung":  "Die Patrick Star Show"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -2964,6 +3013,13 @@
                           "Beginn":  "2026-12-10T10:30:00",
                           "Ende":  "2026-12-10T11:15:00",
                           "Sendung":  "Krieg der Zukunft"
+                      },
+                      {
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
+                          "Beginn":  "2026-12-10T10:30:00",
+                          "Ende":  "2026-12-10T11:25:00",
+                          "Sendung":  "CSI"
                       },
                       {
                           "Art":  "Krimi",
@@ -3015,20 +3071,6 @@
                           "Sendung":  "Elefant, Tiger \u0026 Co."
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-10T10:35:00",
-                          "Ende":  "2026-12-10T11:25:00",
-                          "Sendung":  "CSI"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T10:35:00",
-                          "Ende":  "2026-12-10T11:00:00",
-                          "Sendung":  "Schere, Stein, Papier"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "Pro7 Deutschland HD",
                           "Beginn":  "2026-12-10T10:35:00",
@@ -3041,6 +3083,13 @@
                           "Beginn":  "2026-12-10T10:40:00",
                           "Ende":  "2026-12-10T11:20:00",
                           "Sendung":  "Große Pötte und schwere Lasten - Malochen im Hamburger Hafen"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T10:40:00",
+                          "Ende":  "2026-12-10T11:00:00",
+                          "Sendung":  "Schere, Stein, Papier"
                       },
                       {
                           "Art":  "Serie",
@@ -3249,7 +3298,7 @@
                           "Art":  "Serie",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-10T11:20:00",
-                          "Ende":  "2026-12-10T12:15:00",
+                          "Ende":  "2026-12-10T12:10:00",
                           "Sendung":  "East Harbour Heroes: Dicke Fische, große Pötte"
                       },
                       {
@@ -3270,7 +3319,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T11:25:00",
-                          "Ende":  "2026-12-10T11:55:00",
+                          "Ende":  "2026-12-10T11:50:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -3352,6 +3401,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T11:50:00",
+                          "Ende":  "2026-12-10T12:15:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "ProSieben MAXX HD",
                           "Beginn":  "2026-12-10T11:50:00",
                           "Ende":  "2026-12-10T12:40:00",
@@ -3391,13 +3447,6 @@
                           "Beginn":  "2026-12-10T11:55:00",
                           "Ende":  "2026-12-10T12:10:00",
                           "Sendung":  "Marinette"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T11:55:00",
-                          "Ende":  "2026-12-10T12:20:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -3492,6 +3541,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-10T12:10:00",
+                          "Ende":  "2026-12-10T13:00:00",
+                          "Sendung":  "East Harbour Heroes: Netze, Nerven, Nadelöhr"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "Super RTL Deutschland HD",
                           "Beginn":  "2026-12-10T12:10:00",
                           "Ende":  "2026-12-10T12:40:00",
@@ -3527,24 +3583,17 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "N24 Doku HD",
+                          "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T12:15:00",
-                          "Ende":  "2026-12-10T13:10:00",
-                          "Sendung":  "East Harbour Heroes: Netze, Nerven, Nadelöhr"
+                          "Ende":  "2026-12-10T12:40:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Krimi",
                           "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-10T12:20:00",
-                          "Ende":  "2026-12-10T13:10:00",
+                          "Ende":  "2026-12-10T13:05:00",
                           "Sendung":  "CSI: Miami"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T12:20:00",
-                          "Ende":  "2026-12-10T12:50:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -3611,6 +3660,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T12:40:00",
+                          "Ende":  "2026-12-10T12:55:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "ProSieben MAXX HD",
                           "Beginn":  "2026-12-10T12:40:00",
                           "Ende":  "2026-12-10T13:25:00",
@@ -3652,18 +3708,18 @@
                           "Sendung":  "Sherlock Yack - Der Zoodetektiv"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T12:50:00",
-                          "Ende":  "2026-12-10T13:00:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
-                      },
-                      {
                           "Art":  "Spielfilm",
                           "Sender":  "SWR BW HD",
                           "Beginn":  "2026-12-10T12:55:00",
                           "Ende":  "2026-12-10T14:25:00",
                           "Sendung":  "Lottoschein ins Glück"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T12:55:00",
+                          "Ende":  "2026-12-10T13:20:00",
+                          "Sendung":  "Schere, Stein, Papier"
                       },
                       {
                           "Art":  "Serie",
@@ -3674,10 +3730,24 @@
                       },
                       {
                           "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-10T13:00:00",
+                          "Ende":  "2026-12-10T14:00:00",
+                          "Sendung":  "Fähren - Wo jede Minute zählt"
+                      },
+                      {
+                          "Art":  "Dokumentation",
                           "Sender":  "NTV",
                           "Beginn":  "2026-12-10T13:00:00",
                           "Ende":  "2026-12-10T13:15:00",
                           "Sendung":  "Nachrichten"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "phoenix",
+                          "Beginn":  "2026-12-10T13:00:00",
+                          "Ende":  "2026-12-10T17:30:00",
+                          "Sendung":  "Phoenix vor Ort"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -3723,13 +3793,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T13:00:00",
-                          "Ende":  "2026-12-10T13:30:00",
-                          "Sendung":  "Die Casagrandes"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "RTLZWEI Deutschland HD",
                           "Beginn":  "2026-12-10T13:00:00",
                           "Ende":  "2026-12-10T14:00:00",
@@ -3751,6 +3814,13 @@
                       },
                       {
                           "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
+                          "Beginn":  "2026-12-10T13:05:00",
+                          "Ende":  "2026-12-10T14:00:00",
+                          "Sendung":  "CSI: Miami"
+                      },
+                      {
+                          "Art":  "Krimi",
                           "Sender":  "zdf_neo HD",
                           "Beginn":  "2026-12-10T13:05:00",
                           "Ende":  "2026-12-10T14:00:00",
@@ -3762,20 +3832,6 @@
                           "Beginn":  "2026-12-10T13:05:00",
                           "Ende":  "2026-12-10T13:45:00",
                           "Sendung":  "Voll zu spät!"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-10T13:10:00",
-                          "Ende":  "2026-12-10T14:05:00",
-                          "Sendung":  "Fähren - Wo jede Minute zählt"
-                      },
-                      {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-10T13:10:00",
-                          "Ende":  "2026-12-10T14:05:00",
-                          "Sendung":  "CSI: Miami"
                       },
                       {
                           "Art":  "Serie",
@@ -3828,6 +3884,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T13:20:00",
+                          "Ende":  "2026-12-10T13:45:00",
+                          "Sendung":  "Schere, Stein, Papier"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "RTLup HD",
                           "Beginn":  "2026-12-10T13:20:00",
                           "Ende":  "2026-12-10T14:10:00",
@@ -3869,13 +3932,6 @@
                           "Sendung":  "Entscheidung auf dem Schlachtfeld"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T13:30:00",
-                          "Ende":  "2026-12-10T13:50:00",
-                          "Sendung":  "Die Casagrandes"
-                      },
-                      {
                           "Art":  "Krimi",
                           "Sender":  "hr-fernsehen HD",
                           "Beginn":  "2026-12-10T13:40:00",
@@ -3895,6 +3951,13 @@
                           "Beginn":  "2026-12-10T13:40:00",
                           "Ende":  "2026-12-10T14:10:00",
                           "Sendung":  "Die Zeitfälscherin"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T13:45:00",
+                          "Ende":  "2026-12-10T14:10:00",
+                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -3930,13 +3993,6 @@
                           "Beginn":  "2026-12-10T13:50:00",
                           "Ende":  "2026-12-10T14:45:00",
                           "Sendung":  "Matlock"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T13:50:00",
-                          "Ende":  "2026-12-10T14:15:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Krimi",
@@ -3975,6 +4031,13 @@
                       },
                       {
                           "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-10T14:00:00",
+                          "Ende":  "2026-12-10T15:50:00",
+                          "Sendung":  "Auf Fangfahrt - Der Hochseetrawler"
+                      },
+                      {
+                          "Art":  "Dokumentation",
                           "Sender":  "NDR FS HH HD",
                           "Beginn":  "2026-12-10T14:00:00",
                           "Ende":  "2026-12-10T15:00:00",
@@ -3993,6 +4056,13 @@
                           "Beginn":  "2026-12-10T14:00:00",
                           "Ende":  "2026-12-10T15:00:00",
                           "Sendung":  "Lifestyle \u0026 Reise"
+                      },
+                      {
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
+                          "Beginn":  "2026-12-10T14:00:00",
+                          "Ende":  "2026-12-10T15:00:00",
+                          "Sendung":  "CSI: Miami"
                       },
                       {
                           "Art":  "Krimi",
@@ -4044,25 +4114,18 @@
                           "Sendung":  "Nationalparks - Geschützte Naturwunder: Islands Herz aus Feuer und Eis"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-10T14:05:00",
-                          "Ende":  "2026-12-10T15:55:00",
-                          "Sendung":  "Auf Fangfahrt - Der Hochseetrawler"
-                      },
-                      {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-10T14:05:00",
-                          "Ende":  "2026-12-10T15:00:00",
-                          "Sendung":  "CSI: Miami"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-10T14:10:00",
                           "Ende":  "2026-12-10T14:35:00",
                           "Sendung":  "Schloss Einstein - Erfurt"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T14:10:00",
+                          "Ende":  "2026-12-10T14:35:00",
+                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -4105,13 +4168,6 @@
                           "Beginn":  "2026-12-10T14:15:00",
                           "Ende":  "2026-12-10T15:15:00",
                           "Sendung":  "Der gefährlichste Job Alaskas - Die Serie"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T14:15:00",
-                          "Ende":  "2026-12-10T14:40:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -4185,17 +4241,17 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T14:35:00",
+                          "Ende":  "2026-12-10T15:00:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "Pro7 Deutschland HD",
                           "Beginn":  "2026-12-10T14:35:00",
                           "Ende":  "2026-12-10T15:05:00",
                           "Sendung":  "2 Broke Girls"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T14:40:00",
-                          "Ende":  "2026-12-10T15:00:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -4429,6 +4485,13 @@
                           "Sendung":  "Hardcore Pawn - Das härteste Pfandhaus Detroits"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "WELT HD",
+                          "Beginn":  "2026-12-10T15:25:00",
+                          "Ende":  "2026-12-10T15:55:00",
+                          "Sendung":  "WELT-Spezial"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "ONE HD",
                           "Beginn":  "2026-12-10T15:25:00",
@@ -4446,7 +4509,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T15:25:00",
-                          "Ende":  "2026-12-10T15:55:00",
+                          "Ende":  "2026-12-10T15:50:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -4469,13 +4532,6 @@
                           "Beginn":  "2026-12-10T15:30:00",
                           "Ende":  "2026-12-10T15:40:00",
                           "Sendung":  "ntv Wirtschaft"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "WELT HD",
-                          "Beginn":  "2026-12-10T15:30:00",
-                          "Ende":  "2026-12-10T15:55:00",
-                          "Sendung":  "WELT-Spezial"
                       },
                       {
                           "Art":  "Krimi",
@@ -4534,11 +4590,25 @@
                           "Sendung":  "Wild Kat"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-10T15:50:00",
+                          "Ende":  "2026-12-10T16:50:00",
+                          "Sendung":  "Geheimnisvoller Bodensee - Auf der Jagd nach Schiffen und Schätzen"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-10T15:50:00",
                           "Ende":  "2026-12-10T16:15:00",
                           "Sendung":  "Lassie"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T15:50:00",
+                          "Ende":  "2026-12-10T16:15:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -4555,25 +4625,11 @@
                           "Sendung":  "Hardcore Pawn - Das härteste Pfandhaus Detroits"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-10T15:55:00",
-                          "Ende":  "2026-12-10T16:50:00",
-                          "Sendung":  "Geheimnisvoller Bodensee - Auf der Jagd nach Schiffen und Schätzen"
-                      },
-                      {
                           "Art":  "Krimi",
                           "Sender":  "VOXup HD",
                           "Beginn":  "2026-12-10T15:55:00",
                           "Ende":  "2026-12-10T16:50:00",
                           "Sendung":  "CSI: Den Tätern auf der Spur"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T15:55:00",
-                          "Ende":  "2026-12-10T16:20:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -4696,6 +4752,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T16:15:00",
+                          "Ende":  "2026-12-10T16:45:00",
+                          "Sendung":  "Schere, Stein, Papier"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "ProSieben MAXX HD",
                           "Beginn":  "2026-12-10T16:15:00",
                           "Ende":  "2026-12-10T16:45:00",
@@ -4721,13 +4784,6 @@
                           "Beginn":  "2026-12-10T16:20:00",
                           "Ende":  "2026-12-10T17:15:00",
                           "Sendung":  "Mord ist ihr Hobby"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T16:20:00",
-                          "Ende":  "2026-12-10T16:45:00",
-                          "Sendung":  "Schere, Stein, Papier"
                       },
                       {
                           "Art":  "Serie",
@@ -4859,7 +4915,7 @@
                           "Art":  "Serie",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-10T16:50:00",
-                          "Ende":  "2026-12-10T17:45:00",
+                          "Ende":  "2026-12-10T17:40:00",
                           "Sendung":  "Was wirklich geschah: Folge 9"
                       },
                       {
@@ -4954,6 +5010,13 @@
                           "Sendung":  "Seelöwe \u0026 Co. - tierisch beliebt"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "WELT HD",
+                          "Beginn":  "2026-12-10T17:10:00",
+                          "Ende":  "2026-12-10T17:45:00",
+                          "Sendung":  "WELT-Spezial"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-10T17:10:00",
@@ -4964,7 +5027,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T17:10:00",
-                          "Ende":  "2026-12-10T17:40:00",
+                          "Ende":  "2026-12-10T17:35:00",
                           "Sendung":  "Die Patrick Star Show"
                       },
                       {
@@ -5008,13 +5071,6 @@
                           "Beginn":  "2026-12-10T17:15:00",
                           "Ende":  "2026-12-10T17:30:00",
                           "Sendung":  "ntv Wirtschaft"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "WELT HD",
-                          "Beginn":  "2026-12-10T17:15:00",
-                          "Ende":  "2026-12-10T17:45:00",
-                          "Sendung":  "WELT-Spezial"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -5084,7 +5140,7 @@
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-10T17:30:00",
                           "Ende":  "2026-12-10T18:00:00",
-                          "Sendung":  "phoenix der Tag"
+                          "Sendung":  "Russlands Schattenarmee in Europa"
                       },
                       {
                           "Art":  "Serie",
@@ -5109,6 +5165,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T17:35:00",
+                          "Ende":  "2026-12-10T17:55:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "ProSieben MAXX HD",
                           "Beginn":  "2026-12-10T17:35:00",
                           "Ende":  "2026-12-10T18:00:00",
@@ -5123,10 +5186,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
+                          "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-10T17:40:00",
-                          "Ende":  "2026-12-10T18:00:00",
-                          "Sendung":  "Willkommen bei den Louds"
+                          "Ende":  "2026-12-10T18:25:00",
+                          "Sendung":  "Was wirklich geschah: Folge 10"
                       },
                       {
                           "Art":  "Serie",
@@ -5165,13 +5228,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-10T17:45:00",
-                          "Ende":  "2026-12-10T18:25:00",
-                          "Sendung":  "Was wirklich geschah: Folge 10"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "NITRO HD",
                           "Beginn":  "2026-12-10T17:50:00",
                           "Ende":  "2026-12-10T18:20:00",
@@ -5206,18 +5262,18 @@
                           "Sendung":  "Beutolomäus und der wahre Weihnachtsmann"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T17:55:00",
+                          "Ende":  "2026-12-10T18:20:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "NTV",
                           "Beginn":  "2026-12-10T18:00:00",
                           "Ende":  "2026-12-10T18:30:00",
                           "Sendung":  "Nachrichten"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "phoenix",
-                          "Beginn":  "2026-12-10T18:00:00",
-                          "Ende":  "2026-12-10T18:30:00",
-                          "Sendung":  "Aktuelle Reportage"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -5232,13 +5288,6 @@
                           "Beginn":  "2026-12-10T18:00:00",
                           "Ende":  "2026-12-10T19:00:00",
                           "Sendung":  "SOKO Stuttgart"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T18:00:00",
-                          "Ende":  "2026-12-10T18:25:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -5340,6 +5389,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T18:20:00",
+                          "Ende":  "2026-12-10T18:45:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "NITRO HD",
                           "Beginn":  "2026-12-10T18:20:00",
                           "Ende":  "2026-12-10T18:50:00",
@@ -5358,13 +5414,6 @@
                           "Beginn":  "2026-12-10T18:25:00",
                           "Ende":  "2026-12-10T19:15:00",
                           "Sendung":  "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 7"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T18:25:00",
-                          "Ende":  "2026-12-10T18:45:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -5573,7 +5622,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-10T19:10:00",
-                          "Ende":  "2026-12-10T19:40:00",
+                          "Ende":  "2026-12-10T19:35:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -5724,6 +5773,13 @@
                           "Sendung":  "ALVINNN!!! und die Chipmunks"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-10T19:35:00",
+                          "Ende":  "2026-12-10T20:00:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "arte HD",
                           "Beginn":  "2026-12-10T19:40:00",
@@ -5736,13 +5792,6 @@
                           "Beginn":  "2026-12-10T19:40:00",
                           "Ende":  "2026-12-10T20:15:00",
                           "Sendung":  "K 11 - Kommissare im Einsatz"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-10T19:40:00",
-                          "Ende":  "2026-12-10T20:00:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -5840,7 +5889,7 @@
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-10T20:15:00",
                           "Ende":  "2026-12-10T21:00:00",
-                          "Sendung":  "Dokumentation"
+                          "Sendung":  "Ladendieben ausgeliefert"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -6218,7 +6267,7 @@
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-10T22:15:00",
                           "Ende":  "2026-12-10T23:00:00",
-                          "Sendung":  "Dokumentation"
+                          "Sendung":  "Aldi, Rewe \u0026 Co."
                       },
                       {
                           "Art":  "Dokumentation",
@@ -6329,7 +6378,7 @@
                           "Art":  "Spielfilm",
                           "Sender":  "arte HD",
                           "Beginn":  "2026-12-10T22:55:00",
-                          "Ende":  "2026-12-10T23:30:00",
+                          "Ende":  "2026-12-10T23:25:00",
                           "Sendung":  "Mix Tape"
                       },
                       {
@@ -6358,20 +6407,20 @@
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-10T23:00:00",
                           "Ende":  "2026-12-11T00:00:00",
-                          "Sendung":  "phoenix der Tag"
+                          "Sendung":  "Wie deutsch ist ein deutsches Auto?"
                       },
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "WELT HD",
                           "Beginn":  "2026-12-10T23:00:00",
-                          "Ende":  "2026-12-10T23:50:00",
+                          "Ende":  "2026-12-10T23:55:00",
                           "Sendung":  "Lost Places"
                       },
                       {
                           "Art":  "Dokumentation",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-10T23:05:00",
-                          "Ende":  "2026-12-11T00:05:00",
+                          "Ende":  "2026-12-11T00:00:00",
                           "Sendung":  "Lost Places"
                       },
                       {
@@ -6459,6 +6508,13 @@
                           "Sendung":  "Kommissar Freytag"
                       },
                       {
+                          "Art":  "Spielfilm",
+                          "Sender":  "arte HD",
+                          "Beginn":  "2026-12-10T23:25:00",
+                          "Ende":  "2026-12-11T00:00:00",
+                          "Sendung":  "Mix Tape"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "NTV",
                           "Beginn":  "2026-12-10T23:30:00",
@@ -6478,13 +6534,6 @@
                           "Beginn":  "2026-12-10T23:30:00",
                           "Ende":  "2026-12-11T00:20:00",
                           "Sendung":  "Mord mit Aussicht"
-                      },
-                      {
-                          "Art":  "Spielfilm",
-                          "Sender":  "arte HD",
-                          "Beginn":  "2026-12-10T23:30:00",
-                          "Ende":  "2026-12-11T00:00:00",
-                          "Sendung":  "Mix Tape"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -6537,13 +6586,6 @@
                       },
                       {
                           "Art":  "Dokumentation",
-                          "Sender":  "WELT HD",
-                          "Beginn":  "2026-12-10T23:50:00",
-                          "Ende":  "2026-12-11T00:45:00",
-                          "Sendung":  "Lost Places"
-                      },
-                      {
-                          "Art":  "Dokumentation",
                           "Sender":  "zdf_neo HD",
                           "Beginn":  "2026-12-10T23:50:00",
                           "Ende":  "2026-12-11T00:20:00",
@@ -6571,6 +6613,13 @@
                           "Sendung":  "WWE Legends"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "WELT HD",
+                          "Beginn":  "2026-12-10T23:55:00",
+                          "Ende":  "2026-12-11T00:45:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "Sixx HD",
                           "Beginn":  "2026-12-10T23:55:00",
@@ -6592,6 +6641,13 @@
                           "Sendung":  "Jean-Paul Goude"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-11T00:00:00",
+                          "Ende":  "2026-12-11T00:50:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "NITRO HD",
                           "Beginn":  "2026-12-11T00:00:00",
@@ -6604,13 +6660,6 @@
                           "Beginn":  "2026-12-11T00:00:00",
                           "Ende":  "2026-12-11T00:50:00",
                           "Sendung":  "Richterin Barbara Salesch"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-11T00:05:00",
-                          "Ende":  "2026-12-11T01:00:00",
-                          "Sendung":  "Lost Places"
                       },
                       {
                           "Art":  "Serie",
@@ -6764,7 +6813,7 @@
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-11T00:45:00",
                           "Ende":  "2026-12-11T01:30:00",
-                          "Sendung":  "Dokumentation"
+                          "Sendung":  "Ladendieben ausgeliefert"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -6802,6 +6851,13 @@
                           "Sendung":  "Hamburger Autoperlen"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-11T00:50:00",
+                          "Ende":  "2026-12-11T01:20:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "arte HD",
                           "Beginn":  "2026-12-11T00:50:00",
@@ -6821,13 +6877,6 @@
                           "Beginn":  "2026-12-11T00:50:00",
                           "Ende":  "2026-12-11T01:30:00",
                           "Sendung":  "Richterin Barbara Salesch"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-11T01:00:00",
-                          "Ende":  "2026-12-11T01:45:00",
-                          "Sendung":  "Lost Places"
                       },
                       {
                           "Art":  "Serie",
@@ -6854,7 +6903,7 @@
                           "Art":  "Dokumentation",
                           "Sender":  "NTV",
                           "Beginn":  "2026-12-11T01:10:00",
-                          "Ende":  "2026-12-11T01:55:00",
+                          "Ende":  "2026-12-11T02:00:00",
                           "Sendung":  "Der Zweite Weltkrieg in der Arktis"
                       },
                       {
@@ -6879,10 +6928,17 @@
                           "Sendung":  "Feuerwache 1 - Alarm in Ingolstadt"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-11T01:20:00",
+                          "Ende":  "2026-12-11T01:55:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T01:20:00",
-                          "Ende":  "2026-12-11T01:45:00",
+                          "Ende":  "2026-12-11T01:40:00",
                           "Sendung":  "Hey Arnold!"
                       },
                       {
@@ -6925,7 +6981,7 @@
                           "Sender":  "phoenix",
                           "Beginn":  "2026-12-11T01:30:00",
                           "Ende":  "2026-12-11T02:15:00",
-                          "Sendung":  "Dokumentation"
+                          "Sendung":  "Aldi, Rewe \u0026 Co."
                       },
                       {
                           "Art":  "Krimi",
@@ -6971,24 +7027,17 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T01:40:00",
+                          "Ende":  "2026-12-11T02:05:00",
+                          "Sendung":  "Hey Arnold!"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "Sport1",
                           "Beginn":  "2026-12-11T01:40:00",
                           "Ende":  "2026-12-11T02:35:00",
                           "Sendung":  "Hamburger Autoperlen"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-11T01:45:00",
-                          "Ende":  "2026-12-11T02:30:00",
-                          "Sendung":  "Lost Places"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T01:45:00",
-                          "Ende":  "2026-12-11T02:10:00",
-                          "Sendung":  "Hey Arnold!"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -7013,10 +7062,10 @@
                       },
                       {
                           "Art":  "Dokumentation",
-                          "Sender":  "NTV",
+                          "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-11T01:55:00",
-                          "Ende":  "2026-12-11T02:40:00",
-                          "Sendung":  "Adolf Hitler"
+                          "Ende":  "2026-12-11T02:35:00",
+                          "Sendung":  "Lost Places"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -7041,6 +7090,13 @@
                       },
                       {
                           "Art":  "Dokumentation",
+                          "Sender":  "NTV",
+                          "Beginn":  "2026-12-11T02:00:00",
+                          "Ende":  "2026-12-11T02:50:00",
+                          "Sendung":  "Adolf Hitler"
+                      },
+                      {
+                          "Art":  "Dokumentation",
                           "Sender":  "3sat HD",
                           "Beginn":  "2026-12-11T02:05:00",
                           "Ende":  "2026-12-11T02:35:00",
@@ -7052,6 +7108,13 @@
                           "Beginn":  "2026-12-11T02:05:00",
                           "Ende":  "2026-12-11T03:00:00",
                           "Sendung":  "Feuerwache 3 - Alarm in Rostock"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T02:05:00",
+                          "Ende":  "2026-12-11T02:25:00",
+                          "Sendung":  "Hey Arnold!"
                       },
                       {
                           "Art":  "Serie",
@@ -7080,13 +7143,6 @@
                           "Beginn":  "2026-12-11T02:10:00",
                           "Ende":  "2026-12-11T02:50:00",
                           "Sendung":  "Criminal Minds"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T02:10:00",
-                          "Ende":  "2026-12-11T02:35:00",
-                          "Sendung":  "Hey Arnold!"
                       },
                       {
                           "Art":  "Serie",
@@ -7124,10 +7180,17 @@
                           "Sendung":  "THILO MISCHKE. Dikta-Tour - das Comeback der Autokraten"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T02:25:00",
+                          "Ende":  "2026-12-11T02:50:00",
+                          "Sendung":  "Hey Arnold!"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-11T02:30:00",
-                          "Ende":  "2026-12-11T03:20:00",
+                          "Ende":  "2026-12-11T03:15:00",
                           "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
                       },
                       {
@@ -7181,24 +7244,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T02:35:00",
-                          "Ende":  "2026-12-11T03:00:00",
-                          "Sendung":  "Hey Arnold!"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "Sport1",
                           "Beginn":  "2026-12-11T02:35:00",
                           "Ende":  "2026-12-11T03:00:00",
                           "Sendung":  "Die PS Profis Fahrschule"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "NTV",
-                          "Beginn":  "2026-12-11T02:40:00",
-                          "Ende":  "2026-12-11T03:30:00",
-                          "Sendung":  "Adolf Hitler"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -7208,11 +7257,25 @@
                           "Sendung":  "Das Zeitalter der großen Pyramiden"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "NTV",
+                          "Beginn":  "2026-12-11T02:50:00",
+                          "Ende":  "2026-12-11T03:40:00",
+                          "Sendung":  "Adolf Hitler"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "Sixx HD",
                           "Beginn":  "2026-12-11T02:50:00",
                           "Ende":  "2026-12-11T03:30:00",
                           "Sendung":  "Criminal Minds"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T02:50:00",
+                          "Ende":  "2026-12-11T03:10:00",
+                          "Sendung":  "Hey Arnold!"
                       },
                       {
                           "Art":  "Serie",
@@ -7244,13 +7307,6 @@
                       },
                       {
                           "Art":  "Dokumentation",
-                          "Sender":  "WELT HD",
-                          "Beginn":  "2026-12-11T03:00:00",
-                          "Ende":  "2026-12-11T03:45:00",
-                          "Sendung":  "Lost Places"
-                      },
-                      {
-                          "Art":  "Dokumentation",
                           "Sender":  "ZDF HD",
                           "Beginn":  "2026-12-11T03:00:00",
                           "Ende":  "2026-12-11T03:45:00",
@@ -7262,13 +7318,6 @@
                           "Beginn":  "2026-12-11T03:00:00",
                           "Ende":  "2026-12-11T03:55:00",
                           "Sendung":  "Feuerwache 3 - Alarm in Rostock"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T03:00:00",
-                          "Ende":  "2026-12-11T03:25:00",
-                          "Sendung":  "Hey Arnold!"
                       },
                       {
                           "Art":  "Serie",
@@ -7285,6 +7334,13 @@
                           "Sendung":  "The Outlaws"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "WELT HD",
+                          "Beginn":  "2026-12-11T03:05:00",
+                          "Ende":  "2026-12-11T03:50:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "RTLup HD",
                           "Beginn":  "2026-12-11T03:05:00",
@@ -7292,11 +7348,25 @@
                           "Sendung":  "Staatsanwalt Posch ermittelt"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T03:10:00",
+                          "Ende":  "2026-12-11T03:30:00",
+                          "Sendung":  "Hey Arnold!"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "TLC",
                           "Beginn":  "2026-12-11T03:15:00",
                           "Ende":  "2026-12-11T04:00:00",
                           "Sendung":  "The Crime Chronicles"
+                      },
+                      {
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
+                          "Beginn":  "2026-12-11T03:15:00",
+                          "Ende":  "2026-12-11T04:05:00",
+                          "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
                       },
                       {
                           "Art":  "Spielfilm",
@@ -7320,13 +7390,6 @@
                           "Sendung":  "Berlin erwacht"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-11T03:20:00",
-                          "Ende":  "2026-12-11T04:10:00",
-                          "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
-                      },
-                      {
                           "Art":  "Dokumentation",
                           "Sender":  "3sat HD",
                           "Beginn":  "2026-12-11T03:25:00",
@@ -7348,25 +7411,11 @@
                           "Sendung":  "Das Zeitalter der großen Pyramiden"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T03:25:00",
-                          "Ende":  "2026-12-11T03:50:00",
-                          "Sendung":  "Hey Arnold!"
-                      },
-                      {
                           "Art":  "Dokumentation",
                           "Sender":  "ARD-alpha HD",
                           "Beginn":  "2026-12-11T03:30:00",
                           "Ende":  "2026-12-11T04:30:00",
                           "Sendung":  "Space Night"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "NTV",
-                          "Beginn":  "2026-12-11T03:30:00",
-                          "Ende":  "2026-12-11T04:25:00",
-                          "Sendung":  "Adolf Hitler"
                       },
                       {
                           "Art":  "Krimi",
@@ -7381,6 +7430,13 @@
                           "Beginn":  "2026-12-11T03:30:00",
                           "Ende":  "2026-12-11T04:10:00",
                           "Sendung":  "Criminal Minds"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T03:30:00",
+                          "Ende":  "2026-12-11T03:50:00",
+                          "Sendung":  "Hey Arnold!"
                       },
                       {
                           "Art":  "Serie",
@@ -7418,6 +7474,13 @@
                           "Sendung":  "Auf Streife"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "NTV",
+                          "Beginn":  "2026-12-11T03:40:00",
+                          "Ende":  "2026-12-11T04:30:00",
+                          "Sendung":  "Adolf Hitler"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "RTLup HD",
                           "Beginn":  "2026-12-11T03:40:00",
@@ -7432,13 +7495,6 @@
                           "Sendung":  "Brandenburg - Chronik eines Landes"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "WELT HD",
-                          "Beginn":  "2026-12-11T03:45:00",
-                          "Ende":  "2026-12-11T04:30:00",
-                          "Sendung":  "Lost Places"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T03:45:00",
@@ -7446,18 +7502,18 @@
                           "Sendung":  "Richter Alexander Hold"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "WELT HD",
+                          "Beginn":  "2026-12-11T03:50:00",
+                          "Ende":  "2026-12-11T04:35:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T03:50:00",
                           "Ende":  "2026-12-11T04:15:00",
                           "Sendung":  "Hey Arnold!"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "N24 Doku HD",
-                          "Beginn":  "2026-12-11T03:55:00",
-                          "Ende":  "2026-12-11T04:45:00",
-                          "Sendung":  "Lost Places"
                       },
                       {
                           "Art":  "Krimi",
@@ -7482,6 +7538,13 @@
                       },
                       {
                           "Art":  "Dokumentation",
+                          "Sender":  "N24 Doku HD",
+                          "Beginn":  "2026-12-11T04:00:00",
+                          "Ende":  "2026-12-11T04:45:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
+                          "Art":  "Dokumentation",
                           "Sender":  "WDR Fernsehen",
                           "Beginn":  "2026-12-11T04:00:00",
                           "Ende":  "2026-12-11T04:25:00",
@@ -7502,18 +7565,18 @@
                           "Sendung":  "The Outlaws"
                       },
                       {
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
+                          "Beginn":  "2026-12-11T04:05:00",
+                          "Ende":  "2026-12-11T04:55:00",
+                          "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "ZDFinfo HD",
                           "Beginn":  "2026-12-11T04:10:00",
                           "Ende":  "2026-12-11T04:55:00",
                           "Sendung":  "Das Zeitalter der großen Pyramiden"
-                      },
-                      {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-11T04:10:00",
-                          "Ende":  "2026-12-11T05:00:00",
-                          "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
                       },
                       {
                           "Art":  "Serie",
@@ -7540,7 +7603,7 @@
                           "Art":  "Dokumentation",
                           "Sender":  "Welt der Wunder",
                           "Beginn":  "2026-12-11T04:15:00",
-                          "Ende":  "2026-12-11T05:15:00",
+                          "Ende":  "2026-12-11T05:10:00",
                           "Sendung":  "Welt der Wunder Classics"
                       },
                       {
@@ -7555,7 +7618,7 @@
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T04:15:00",
                           "Ende":  "2026-12-11T04:35:00",
-                          "Sendung":  "Hey Arnold!"
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -7593,13 +7656,6 @@
                           "Sendung":  "Autopsie - Mysteriöse Todesfälle"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "NTV",
-                          "Beginn":  "2026-12-11T04:25:00",
-                          "Ende":  "2026-12-11T05:15:00",
-                          "Sendung":  "Rätselhafte Phänomene"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "RTLup HD",
                           "Beginn":  "2026-12-11T04:25:00",
@@ -7608,10 +7664,10 @@
                       },
                       {
                           "Art":  "Dokumentation",
-                          "Sender":  "WELT HD",
+                          "Sender":  "NTV",
                           "Beginn":  "2026-12-11T04:30:00",
                           "Ende":  "2026-12-11T05:15:00",
-                          "Sendung":  "Lost Places"
+                          "Sendung":  "Rätselhafte Phänomene"
                       },
                       {
                           "Art":  "Serie",
@@ -7621,10 +7677,17 @@
                           "Sendung":  "Richter Alexander Hold"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "WELT HD",
+                          "Beginn":  "2026-12-11T04:35:00",
+                          "Ende":  "2026-12-11T05:15:00",
+                          "Sendung":  "Lost Places"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T04:35:00",
-                          "Ende":  "2026-12-11T04:55:00",
+                          "Ende":  "2026-12-11T05:00:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -7705,11 +7768,11 @@
                           "Sendung":  "Das Zeitalter der großen Pyramiden"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-11T04:55:00",
-                          "Ende":  "2026-12-11T05:00:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
+                          "Ende":  "2026-12-11T05:45:00",
+                          "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
                       },
                       {
                           "Art":  "Serie",
@@ -7717,13 +7780,6 @@
                           "Beginn":  "2026-12-11T04:55:00",
                           "Ende":  "2026-12-11T05:55:00",
                           "Sendung":  "The Outlaws"
-                      },
-                      {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-11T05:00:00",
-                          "Ende":  "2026-12-11T05:05:00",
-                          "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
                       },
                       {
                           "Art":  "Spielfilm",
@@ -7761,13 +7817,6 @@
                           "Sendung":  "The Mentalist"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-11T05:05:00",
-                          "Ende":  "2026-12-11T05:30:00",
-                          "Sendung":  "Medical Detectives - Geheimnisse der Gerichtsmedizin"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "Sat.1 Deutschland HD",
                           "Beginn":  "2026-12-11T05:05:00",
@@ -7780,6 +7829,13 @@
                           "Beginn":  "2026-12-11T05:05:00",
                           "Ende":  "2026-12-11T05:25:00",
                           "Sendung":  "Wohnen nach Wunsch - Ein Duo für vier Wände"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Welt der Wunder",
+                          "Beginn":  "2026-12-11T05:10:00",
+                          "Ende":  "2026-12-11T06:00:00",
+                          "Sendung":  "Welt der Wunder Classics"
                       },
                       {
                           "Art":  "Krimi",
@@ -7808,13 +7864,6 @@
                           "Beginn":  "2026-12-11T05:15:00",
                           "Ende":  "2026-12-11T06:00:00",
                           "Sendung":  "Rätselhafte Phänomene"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "Welt der Wunder",
-                          "Beginn":  "2026-12-11T05:15:00",
-                          "Ende":  "2026-12-11T06:00:00",
-                          "Sendung":  "Welt der Wunder Classics"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -7848,14 +7897,14 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T05:20:00",
-                          "Ende":  "2026-12-11T05:45:00",
+                          "Ende":  "2026-12-11T05:35:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
                           "Sender":  "RTL Deutschland HD",
                           "Beginn":  "2026-12-11T05:20:00",
-                          "Ende":  "2026-12-11T06:00:00",
+                          "Ende":  "2026-12-11T05:25:00",
                           "Sendung":  "Der Blaulicht Report"
                       },
                       {
@@ -7864,6 +7913,13 @@
                           "Beginn":  "2026-12-11T05:25:00",
                           "Ende":  "2026-12-11T05:45:00",
                           "Sendung":  "Dragonball"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "RTL Deutschland HD",
+                          "Beginn":  "2026-12-11T05:25:00",
+                          "Ende":  "2026-12-11T05:50:00",
+                          "Sendung":  "Der Blaulicht Report"
                       },
                       {
                           "Art":  "Serie",
@@ -7929,27 +7985,6 @@
                           "Sendung":  "Schneller als die Polizei erlaubt"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "Vox Deutschland HD",
-                          "Beginn":  "2026-12-11T05:30:00",
-                          "Ende":  "2026-12-11T06:15:00",
-                          "Sendung":  "CSI: New York"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T05:30:00",
-                          "Ende":  "2026-12-11T05:50:00",
-                          "Sendung":  "Call Me Kat"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T05:30:00",
-                          "Ende":  "2026-12-11T06:20:00",
-                          "Sendung":  "Hometown Makeover - Wir renovieren unsere Stadt"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "Super RTL Deutschland HD",
                           "Beginn":  "2026-12-11T05:30:00",
@@ -7985,6 +8020,27 @@
                           "Sendung":  "Rote Rosen"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T05:35:00",
+                          "Ende":  "2026-12-11T05:55:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T05:35:00",
+                          "Ende":  "2026-12-11T05:55:00",
+                          "Sendung":  "Call Me Kat"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T05:35:00",
+                          "Ende":  "2026-12-11T06:25:00",
+                          "Sendung":  "Hometown Makeover - Wir renovieren unsere Stadt"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "ZDFinfo HD",
                           "Beginn":  "2026-12-11T05:40:00",
@@ -8006,11 +8062,11 @@
                           "Sendung":  "Richterin Barbara Salesch"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
+                          "Art":  "Krimi",
+                          "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-11T05:45:00",
-                          "Ende":  "2026-12-11T06:10:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
+                          "Ende":  "2026-12-11T06:15:00",
+                          "Sendung":  "CSI: New York"
                       },
                       {
                           "Art":  "Serie",
@@ -8030,15 +8086,15 @@
                           "Art":  "Krimi",
                           "Sender":  "Kabel Eins Deutschland HD",
                           "Beginn":  "2026-12-11T05:50:00",
-                          "Ende":  "2026-12-11T06:35:00",
+                          "Ende":  "2026-12-11T06:40:00",
                           "Sendung":  "Magnum"
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
+                          "Sender":  "RTL Deutschland HD",
                           "Beginn":  "2026-12-11T05:50:00",
-                          "Ende":  "2026-12-11T06:10:00",
-                          "Sendung":  "Call Me Kat"
+                          "Ende":  "2026-12-11T06:00:00",
+                          "Sendung":  "Der Blaulicht Report"
                       },
                       {
                           "Art":  "Serie",
@@ -8067,6 +8123,20 @@
                           "Beginn":  "2026-12-11T05:55:00",
                           "Ende":  "2026-12-11T06:00:00",
                           "Sendung":  "All Time Classic"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T05:55:00",
+                          "Ende":  "2026-12-11T06:20:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T05:55:00",
+                          "Ende":  "2026-12-11T06:15:00",
+                          "Sendung":  "Call Me Kat"
                       },
                       {
                           "Art":  "Serie",
@@ -8100,7 +8170,7 @@
                           "Art":  "Dokumentation",
                           "Sender":  "Welt der Wunder",
                           "Beginn":  "2026-12-11T06:00:00",
-                          "Ende":  "2026-12-11T07:00:00",
+                          "Ende":  "2026-12-11T06:55:00",
                           "Sendung":  "Welt der Wunder Classics"
                       },
                       {
@@ -8160,13 +8230,6 @@
                           "Sendung":  "Peppa Pig"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T06:10:00",
-                          "Ende":  "2026-12-11T07:05:00",
-                          "Sendung":  "taff"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "HGTV HD",
                           "Beginn":  "2026-12-11T06:10:00",
@@ -8179,13 +8242,6 @@
                           "Beginn":  "2026-12-11T06:10:00",
                           "Ende":  "2026-12-11T06:20:00",
                           "Sendung":  "Maschas Märchen"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T06:10:00",
-                          "Ende":  "2026-12-11T06:40:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -8209,6 +8265,13 @@
                           "Sendung":  "Lost Places"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T06:15:00",
+                          "Ende":  "2026-12-11T07:10:00",
+                          "Sendung":  "taff"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "Vox Deutschland HD",
                           "Beginn":  "2026-12-11T06:15:00",
@@ -8219,7 +8282,7 @@
                           "Art":  "Serie",
                           "Sender":  "Super RTL Deutschland HD",
                           "Beginn":  "2026-12-11T06:15:00",
-                          "Ende":  "2026-12-11T06:20:00",
+                          "Ende":  "2026-12-11T06:30:00",
                           "Sendung":  "Peppa Pig"
                       },
                       {
@@ -8252,17 +8315,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Sixx HD",
+                          "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T06:20:00",
-                          "Ende":  "2026-12-11T07:15:00",
-                          "Sendung":  "Hometown Makeover - Wir renovieren unsere Stadt"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Super RTL Deutschland HD",
-                          "Beginn":  "2026-12-11T06:20:00",
-                          "Ende":  "2026-12-11T06:30:00",
-                          "Sendung":  "Peppa Pig"
+                          "Ende":  "2026-12-11T06:45:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -8287,6 +8343,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T06:25:00",
+                          "Ende":  "2026-12-11T07:20:00",
+                          "Sendung":  "Hometown Makeover - Wir renovieren unsere Stadt"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "HGTV HD",
                           "Beginn":  "2026-12-11T06:30:00",
                           "Ende":  "2026-12-11T06:50:00",
@@ -8298,13 +8361,6 @@
                           "Beginn":  "2026-12-11T06:30:00",
                           "Ende":  "2026-12-11T06:55:00",
                           "Sendung":  "Weihnachtsmann \u0026 Co. KG"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Kabel Eins Deutschland HD",
-                          "Beginn":  "2026-12-11T06:35:00",
-                          "Ende":  "2026-12-11T07:30:00",
-                          "Sendung":  "MacGyver"
                       },
                       {
                           "Art":  "Serie",
@@ -8322,10 +8378,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
+                          "Sender":  "Kabel Eins Deutschland HD",
                           "Beginn":  "2026-12-11T06:40:00",
-                          "Ende":  "2026-12-11T07:00:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
+                          "Ende":  "2026-12-11T07:30:00",
+                          "Sendung":  "MacGyver"
                       },
                       {
                           "Art":  "Serie",
@@ -8340,6 +8396,13 @@
                           "Beginn":  "2026-12-11T06:45:00",
                           "Ende":  "2026-12-11T06:55:00",
                           "Sendung":  "Feuerwehrmann Sam"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T06:45:00",
+                          "Ende":  "2026-12-11T07:10:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -8361,6 +8424,13 @@
                           "Beginn":  "2026-12-11T06:50:00",
                           "Ende":  "2026-12-11T07:10:00",
                           "Sendung":  "House Hunters"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Welt der Wunder",
+                          "Beginn":  "2026-12-11T06:55:00",
+                          "Ende":  "2026-12-11T07:05:00",
+                          "Sendung":  "Welt der Wunder Classics"
                       },
                       {
                           "Art":  "Serie",
@@ -8398,20 +8468,6 @@
                           "Sendung":  "GRIPS Deutsch"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "Welt der Wunder",
-                          "Beginn":  "2026-12-11T07:00:00",
-                          "Ende":  "2026-12-11T08:00:00",
-                          "Sendung":  "Welt der Wunder Classics"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T07:00:00",
-                          "Ende":  "2026-12-11T07:30:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "ProSieben MAXX HD",
                           "Beginn":  "2026-12-11T07:00:00",
@@ -8438,6 +8494,13 @@
                           "Beginn":  "2026-12-11T07:05:00",
                           "Ende":  "2026-12-11T07:20:00",
                           "Sendung":  "Versammlungsfreiheit"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Welt der Wunder",
+                          "Beginn":  "2026-12-11T07:05:00",
+                          "Ende":  "2026-12-11T07:50:00",
+                          "Sendung":  "Welt der Wunder Classics"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -8476,6 +8539,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T07:10:00",
+                          "Ende":  "2026-12-11T07:35:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "Super RTL Deutschland HD",
                           "Beginn":  "2026-12-11T07:10:00",
                           "Ende":  "2026-12-11T07:20:00",
@@ -8504,17 +8574,17 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T07:15:00",
-                          "Ende":  "2026-12-11T07:40:00",
-                          "Sendung":  "Friends"
+                          "Sender":  "KiKa HD",
+                          "Beginn":  "2026-12-11T07:20:00",
+                          "Ende":  "2026-12-11T07:45:00",
+                          "Sendung":  "Lauras Stern"
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "KiKa HD",
+                          "Sender":  "Sixx HD",
                           "Beginn":  "2026-12-11T07:20:00",
-                          "Ende":  "2026-12-11T07:35:00",
-                          "Sendung":  "Lauras Stern"
+                          "Ende":  "2026-12-11T07:50:00",
+                          "Sendung":  "Friends"
                       },
                       {
                           "Art":  "Serie",
@@ -8548,7 +8618,7 @@
                           "Art":  "Krimi",
                           "Sender":  "Kabel Eins Deutschland HD",
                           "Beginn":  "2026-12-11T07:30:00",
-                          "Ende":  "2026-12-11T08:20:00",
+                          "Ende":  "2026-12-11T08:25:00",
                           "Sendung":  "FBI: Special Crime Unit"
                       },
                       {
@@ -8561,16 +8631,9 @@
                       {
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T07:30:00",
-                          "Ende":  "2026-12-11T07:55:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-11T07:35:00",
-                          "Ende":  "2026-12-11T07:45:00",
-                          "Sendung":  "Lauras Stern"
+                          "Ende":  "2026-12-11T08:00:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -8578,13 +8641,6 @@
                           "Beginn":  "2026-12-11T07:40:00",
                           "Ende":  "2026-12-11T08:30:00",
                           "Sendung":  "Sturm der Liebe"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T07:40:00",
-                          "Ende":  "2026-12-11T08:10:00",
-                          "Sendung":  "Friends"
                       },
                       {
                           "Art":  "Serie",
@@ -8615,6 +8671,13 @@
                           "Sendung":  "Peppa Pig"
                       },
                       {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Welt der Wunder",
+                          "Beginn":  "2026-12-11T07:50:00",
+                          "Ende":  "2026-12-11T08:50:00",
+                          "Sendung":  "Welt der Wunder Classics"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "NITRO HD",
                           "Beginn":  "2026-12-11T07:50:00",
@@ -8627,6 +8690,13 @@
                           "Beginn":  "2026-12-11T07:50:00",
                           "Ende":  "2026-12-11T08:40:00",
                           "Sendung":  "Gauner vs. Kaufhaus-Cops"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T07:50:00",
+                          "Ende":  "2026-12-11T08:15:00",
+                          "Sendung":  "Friends"
                       },
                       {
                           "Art":  "Serie",
@@ -8651,17 +8721,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T07:55:00",
-                          "Ende":  "2026-12-11T08:25:00",
-                          "Sendung":  "DORA"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "Super RTL Deutschland HD",
                           "Beginn":  "2026-12-11T07:55:00",
-                          "Ende":  "2026-12-11T08:00:00",
-                          "Sendung":  "Peppa Pig"
+                          "Ende":  "2026-12-11T08:15:00",
+                          "Sendung":  "Baby Lemminge"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -8669,13 +8732,6 @@
                           "Beginn":  "2026-12-11T08:00:00",
                           "Ende":  "2026-12-11T08:30:00",
                           "Sendung":  "RESPEKT - Demokratische Grundwerte für alle!"
-                      },
-                      {
-                          "Art":  "Dokumentation",
-                          "Sender":  "Welt der Wunder",
-                          "Beginn":  "2026-12-11T08:00:00",
-                          "Ende":  "2026-12-11T09:00:00",
-                          "Sendung":  "Welt der Wunder Classics"
                       },
                       {
                           "Art":  "Krimi",
@@ -8700,17 +8756,17 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T08:00:00",
+                          "Ende":  "2026-12-11T08:25:00",
+                          "Sendung":  "DORA"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "RTLZWEI Deutschland HD",
                           "Beginn":  "2026-12-11T08:00:00",
                           "Ende":  "2026-12-11T09:00:00",
                           "Sendung":  "Der Trödeltrupp - Das Geld liegt im Keller"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Super RTL Deutschland HD",
-                          "Beginn":  "2026-12-11T08:00:00",
-                          "Ende":  "2026-12-11T08:15:00",
-                          "Sendung":  "Baby Lemminge"
                       },
                       {
                           "Art":  "Serie",
@@ -8742,13 +8798,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T08:10:00",
-                          "Ende":  "2026-12-11T08:35:00",
-                          "Sendung":  "Die Simpsons"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T08:10:00",
                           "Ende":  "2026-12-11T09:05:00",
@@ -8756,9 +8805,16 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T08:15:00",
+                          "Ende":  "2026-12-11T08:40:00",
+                          "Sendung":  "Die Simpsons"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T08:10:00",
-                          "Ende":  "2026-12-11T09:05:00",
+                          "Beginn":  "2026-12-11T08:15:00",
+                          "Ende":  "2026-12-11T09:15:00",
                           "Sendung":  "Friends"
                       },
                       {
@@ -8771,15 +8827,15 @@
                       {
                           "Art":  "Krimi",
                           "Sender":  "Kabel Eins Deutschland HD",
-                          "Beginn":  "2026-12-11T08:20:00",
-                          "Ende":  "2026-12-11T09:15:00",
+                          "Beginn":  "2026-12-11T08:25:00",
+                          "Ende":  "2026-12-11T09:20:00",
                           "Sendung":  "Monk"
                       },
                       {
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-11T08:25:00",
-                          "Ende":  "2026-12-11T08:45:00",
+                          "Ende":  "2026-12-11T08:35:00",
                           "Sendung":  "Meine Freundin Conni"
                       },
                       {
@@ -8812,10 +8868,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
+                          "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-11T08:35:00",
-                          "Ende":  "2026-12-11T09:00:00",
-                          "Sendung":  "How I Met Your Mother"
+                          "Ende":  "2026-12-11T08:45:00",
+                          "Sendung":  "Meine Freundin Conni"
                       },
                       {
                           "Art":  "Serie",
@@ -8823,6 +8879,13 @@
                           "Beginn":  "2026-12-11T08:35:00",
                           "Ende":  "2026-12-11T09:35:00",
                           "Sendung":  "Das Jugendgericht"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T08:40:00",
+                          "Ende":  "2026-12-11T09:05:00",
+                          "Sendung":  "How I Met Your Mother"
                       },
                       {
                           "Art":  "Serie",
@@ -8851,6 +8914,13 @@
                           "Beginn":  "2026-12-11T08:45:00",
                           "Ende":  "2026-12-11T09:40:00",
                           "Sendung":  "Verklag mich doch!"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Welt der Wunder",
+                          "Beginn":  "2026-12-11T08:50:00",
+                          "Ende":  "2026-12-11T09:50:00",
+                          "Sendung":  "Welt der Wunder Classics"
                       },
                       {
                           "Art":  "Krimi",
@@ -8916,25 +8986,11 @@
                           "Sendung":  "Nachrichten"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "Welt der Wunder",
-                          "Beginn":  "2026-12-11T09:00:00",
-                          "Ende":  "2026-12-11T10:00:00",
-                          "Sendung":  "Welt der Wunder Classics"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "KiKa HD",
                           "Beginn":  "2026-12-11T09:00:00",
                           "Ende":  "2026-12-11T09:10:00",
                           "Sendung":  "Ernest \u0026 Celestine"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T09:00:00",
-                          "Ende":  "2026-12-11T09:30:00",
-                          "Sendung":  "The Middle"
                       },
                       {
                           "Art":  "Serie",
@@ -8973,17 +9029,17 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "SAT.1 Gold HD",
+                          "Sender":  "Pro7 Deutschland HD",
                           "Beginn":  "2026-12-11T09:05:00",
-                          "Ende":  "2026-12-11T10:00:00",
-                          "Sendung":  "Richter Alexander Hold"
+                          "Ende":  "2026-12-11T09:35:00",
+                          "Sendung":  "The Middle"
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Sixx HD",
+                          "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T09:05:00",
                           "Ende":  "2026-12-11T10:05:00",
-                          "Sendung":  "Grey\u0027s Anatomy"
+                          "Sendung":  "Richter Alexander Hold"
                       },
                       {
                           "Art":  "Serie",
@@ -9008,13 +9064,6 @@
                       },
                       {
                           "Art":  "Krimi",
-                          "Sender":  "Kabel Eins Deutschland HD",
-                          "Beginn":  "2026-12-11T09:15:00",
-                          "Ende":  "2026-12-11T10:15:00",
-                          "Sendung":  "Monk"
-                      },
-                      {
-                          "Art":  "Krimi",
                           "Sender":  "ONE HD",
                           "Beginn":  "2026-12-11T09:15:00",
                           "Ende":  "2026-12-11T10:05:00",
@@ -9024,8 +9073,22 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T09:15:00",
-                          "Ende":  "2026-12-11T09:45:00",
+                          "Ende":  "2026-12-11T09:40:00",
                           "Sendung":  "Paw Patrol"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T09:15:00",
+                          "Ende":  "2026-12-11T10:10:00",
+                          "Sendung":  "Grey\u0027s Anatomy"
+                      },
+                      {
+                          "Art":  "Krimi",
+                          "Sender":  "Kabel Eins Deutschland HD",
+                          "Beginn":  "2026-12-11T09:20:00",
+                          "Ende":  "2026-12-11T10:15:00",
+                          "Sendung":  "Monk"
                       },
                       {
                           "Art":  "Serie",
@@ -9050,13 +9113,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T09:30:00",
-                          "Ende":  "2026-12-11T10:00:00",
-                          "Sendung":  "The Middle"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "RTL Deutschland HD",
                           "Beginn":  "2026-12-11T09:30:00",
                           "Ende":  "2026-12-11T10:00:00",
@@ -9075,6 +9131,13 @@
                           "Beginn":  "2026-12-11T09:35:00",
                           "Ende":  "2026-12-11T09:45:00",
                           "Sendung":  "Der Kater mit Hut"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T09:35:00",
+                          "Ende":  "2026-12-11T10:00:00",
+                          "Sendung":  "The Middle"
                       },
                       {
                           "Art":  "Serie",
@@ -9106,6 +9169,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T09:40:00",
+                          "Ende":  "2026-12-11T10:00:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "VOXup HD",
                           "Beginn":  "2026-12-11T09:40:00",
                           "Ende":  "2026-12-11T10:40:00",
@@ -9127,17 +9197,17 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T09:45:00",
-                          "Ende":  "2026-12-11T10:10:00",
-                          "Sendung":  "Willkommen bei den Louds"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "rbb Berlin HD",
                           "Beginn":  "2026-12-11T09:45:00",
                           "Ende":  "2026-12-11T10:30:00",
                           "Sendung":  "In aller Freundschaft"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Welt der Wunder",
+                          "Beginn":  "2026-12-11T09:50:00",
+                          "Ende":  "2026-12-11T11:00:00",
+                          "Sendung":  "Welt der Wunder Classics"
                       },
                       {
                           "Art":  "Serie",
@@ -9175,13 +9245,6 @@
                           "Sendung":  "Nachrichten"
                       },
                       {
-                          "Art":  "Dokumentation",
-                          "Sender":  "Welt der Wunder",
-                          "Beginn":  "2026-12-11T10:00:00",
-                          "Ende":  "2026-12-11T11:00:00",
-                          "Sendung":  "Welt der Wunder Classics"
-                      },
-                      {
                           "Art":  "Spielfilm",
                           "Sender":  "DF1 HD",
                           "Beginn":  "2026-12-11T10:00:00",
@@ -9194,6 +9257,13 @@
                           "Beginn":  "2026-12-11T10:00:00",
                           "Ende":  "2026-12-11T10:10:00",
                           "Sendung":  "Simon Superhase"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T10:00:00",
+                          "Ende":  "2026-12-11T10:15:00",
+                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -9224,13 +9294,6 @@
                           "Sendung":  "Richter Alexander Hold"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "SAT.1 Gold HD",
-                          "Beginn":  "2026-12-11T10:00:00",
-                          "Ende":  "2026-12-11T11:00:00",
-                          "Sendung":  "Unsere kleine Farm"
-                      },
-                      {
                           "Art":  "Krimi",
                           "Sender":  "ONE HD",
                           "Beginn":  "2026-12-11T10:05:00",
@@ -9239,10 +9302,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Sixx HD",
+                          "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T10:05:00",
                           "Ende":  "2026-12-11T11:00:00",
-                          "Sendung":  "Grey\u0027s Anatomy"
+                          "Sendung":  "Unsere kleine Farm"
                       },
                       {
                           "Art":  "Serie",
@@ -9253,10 +9316,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
+                          "Sender":  "Sixx HD",
                           "Beginn":  "2026-12-11T10:10:00",
-                          "Ende":  "2026-12-11T10:35:00",
-                          "Sendung":  "Die Patrick Star Show"
+                          "Ende":  "2026-12-11T11:05:00",
+                          "Sendung":  "Grey\u0027s Anatomy"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -9285,6 +9348,13 @@
                           "Beginn":  "2026-12-11T10:15:00",
                           "Ende":  "2026-12-11T11:00:00",
                           "Sendung":  "Der wunderliche Buchladen von Dog und Puck"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T10:15:00",
+                          "Ende":  "2026-12-11T10:40:00",
+                          "Sendung":  "Die Patrick Star Show"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -9332,7 +9402,7 @@
                           "Art":  "Serie",
                           "Sender":  "Pro7 Deutschland HD",
                           "Beginn":  "2026-12-11T10:25:00",
-                          "Ende":  "2026-12-11T10:50:00",
+                          "Ende":  "2026-12-11T10:55:00",
                           "Sendung":  "2 Broke Girls"
                       },
                       {
@@ -9400,13 +9470,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T10:35:00",
-                          "Ende":  "2026-12-11T11:00:00",
-                          "Sendung":  "Schere, Stein, Papier"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "RTLup HD",
                           "Beginn":  "2026-12-11T10:35:00",
                           "Ende":  "2026-12-11T11:30:00",
@@ -9425,6 +9488,13 @@
                           "Beginn":  "2026-12-11T10:40:00",
                           "Ende":  "2026-12-11T12:10:00",
                           "Sendung":  "Die letzte Reise"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T10:40:00",
+                          "Ende":  "2026-12-11T11:00:00",
+                          "Sendung":  "Schere, Stein, Papier"
                       },
                       {
                           "Art":  "Serie",
@@ -9449,13 +9519,6 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T10:50:00",
-                          "Ende":  "2026-12-11T11:20:00",
-                          "Sendung":  "Two And A Half Men"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "HGTV HD",
                           "Beginn":  "2026-12-11T10:55:00",
                           "Ende":  "2026-12-11T11:55:00",
@@ -9467,6 +9530,13 @@
                           "Beginn":  "2026-12-11T10:55:00",
                           "Ende":  "2026-12-11T11:40:00",
                           "Sendung":  "Rote Rosen"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T10:55:00",
+                          "Ende":  "2026-12-11T11:25:00",
+                          "Sendung":  "Two And A Half Men"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -9481,13 +9551,6 @@
                           "Beginn":  "2026-12-11T11:00:00",
                           "Ende":  "2026-12-11T11:20:00",
                           "Sendung":  "Wer ist Andrew Tate?"
-                      },
-                      {
-                          "Art":  "Spielfilm",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T11:00:00",
-                          "Ende":  "2026-12-11T11:55:00",
-                          "Sendung":  "Gilmore Girls"
                       },
                       {
                           "Art":  "Serie",
@@ -9537,6 +9600,13 @@
                           "Beginn":  "2026-12-11T11:05:00",
                           "Ende":  "2026-12-11T11:55:00",
                           "Sendung":  "Hofgeschichten - Ackern zwischen Alpen und Ostsee"
+                      },
+                      {
+                          "Art":  "Spielfilm",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T11:05:00",
+                          "Ende":  "2026-12-11T12:00:00",
+                          "Sendung":  "Gilmore Girls"
                       },
                       {
                           "Art":  "Serie",
@@ -9623,13 +9693,6 @@
                           "Sendung":  "World Wide Cybercrime"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T11:20:00",
-                          "Ende":  "2026-12-11T11:50:00",
-                          "Sendung":  "Two And A Half Men"
-                      },
-                      {
                           "Art":  "Dokumentation",
                           "Sender":  "arte HD",
                           "Beginn":  "2026-12-11T11:25:00",
@@ -9647,8 +9710,15 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T11:25:00",
-                          "Ende":  "2026-12-11T11:55:00",
+                          "Ende":  "2026-12-11T11:50:00",
                           "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T11:25:00",
+                          "Ende":  "2026-12-11T11:50:00",
+                          "Sendung":  "Two And A Half Men"
                       },
                       {
                           "Art":  "Serie",
@@ -9743,9 +9813,16 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
+                          "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T11:50:00",
                           "Ende":  "2026-12-11T12:15:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T11:50:00",
+                          "Ende":  "2026-12-11T12:20:00",
                           "Sendung":  "The Big Bang Theory"
                       },
                       {
@@ -9770,25 +9847,11 @@
                           "Sendung":  "Dr. Quinn - Ärztin aus Leidenschaft"
                       },
                       {
-                          "Art":  "Spielfilm",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T11:55:00",
-                          "Ende":  "2026-12-11T12:55:00",
-                          "Sendung":  "Gilmore Girls"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "HGTV HD",
                           "Beginn":  "2026-12-11T11:55:00",
                           "Ende":  "2026-12-11T12:55:00",
                           "Sendung":  "Mein Haus am Strand"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T11:55:00",
-                          "Ende":  "2026-12-11T12:20:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -9824,6 +9887,13 @@
                           "Beginn":  "2026-12-11T12:00:00",
                           "Ende":  "2026-12-11T12:45:00",
                           "Sendung":  "World Wide Cybercrime"
+                      },
+                      {
+                          "Art":  "Spielfilm",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T12:00:00",
+                          "Ende":  "2026-12-11T13:00:00",
+                          "Sendung":  "Gilmore Girls"
                       },
                       {
                           "Art":  "Serie",
@@ -9911,10 +9981,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
+                          "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T12:15:00",
-                          "Ende":  "2026-12-11T12:45:00",
-                          "Sendung":  "The Big Bang Theory"
+                          "Ende":  "2026-12-11T12:40:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Krimi",
@@ -9925,10 +9995,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
+                          "Sender":  "Pro7 Deutschland HD",
                           "Beginn":  "2026-12-11T12:20:00",
-                          "Ende":  "2026-12-11T12:50:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
+                          "Ende":  "2026-12-11T12:45:00",
+                          "Sendung":  "The Big Bang Theory"
                       },
                       {
                           "Art":  "Serie",
@@ -9995,6 +10065,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T12:40:00",
+                          "Ende":  "2026-12-11T13:00:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "Super RTL Deutschland HD",
                           "Beginn":  "2026-12-11T12:40:00",
                           "Ende":  "2026-12-11T13:05:00",
@@ -10011,7 +10088,7 @@
                           "Art":  "Serie",
                           "Sender":  "Pro7 Deutschland HD",
                           "Beginn":  "2026-12-11T12:45:00",
-                          "Ende":  "2026-12-11T13:10:00",
+                          "Ende":  "2026-12-11T13:15:00",
                           "Sendung":  "How I Met Your Mother"
                       },
                       {
@@ -10030,24 +10107,10 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T12:50:00",
-                          "Ende":  "2026-12-11T13:00:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T12:50:00",
                           "Ende":  "2026-12-11T13:45:00",
                           "Sendung":  "Die Waltons"
-                      },
-                      {
-                          "Art":  "Spielfilm",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T12:55:00",
-                          "Ende":  "2026-12-11T13:50:00",
-                          "Sendung":  "Gilmore Girls"
                       },
                       {
                           "Art":  "Spielfilm",
@@ -10113,11 +10176,18 @@
                           "Sendung":  "Genius"
                       },
                       {
+                          "Art":  "Spielfilm",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T13:00:00",
+                          "Ende":  "2026-12-11T13:55:00",
+                          "Sendung":  "Gilmore Girls"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T13:00:00",
-                          "Ende":  "2026-12-11T13:30:00",
-                          "Sendung":  "Die Casagrandes"
+                          "Ende":  "2026-12-11T13:25:00",
+                          "Sendung":  "Schere, Stein, Papier"
                       },
                       {
                           "Art":  "Serie",
@@ -10176,13 +10246,6 @@
                           "Sendung":  "In aller Freundschaft"
                       },
                       {
-                          "Art":  "Serie",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T13:10:00",
-                          "Ende":  "2026-12-11T13:40:00",
-                          "Sendung":  "The Middle"
-                      },
-                      {
                           "Art":  "Dokumentation",
                           "Sender":  "Anixe+",
                           "Beginn":  "2026-12-11T13:15:00",
@@ -10202,6 +10265,13 @@
                           "Beginn":  "2026-12-11T13:15:00",
                           "Ende":  "2026-12-11T13:40:00",
                           "Sendung":  "Die Zeitfälscherin"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T13:15:00",
+                          "Ende":  "2026-12-11T13:40:00",
+                          "Sendung":  "The Middle"
                       },
                       {
                           "Art":  "Serie",
@@ -10232,6 +10302,13 @@
                           "Sendung":  "Der gefährlichste Job Alaskas - Die Serie"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T13:25:00",
+                          "Ende":  "2026-12-11T13:50:00",
+                          "Sendung":  "Schere, Stein, Papier"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "NTV",
                           "Beginn":  "2026-12-11T13:30:00",
@@ -10251,13 +10328,6 @@
                           "Beginn":  "2026-12-11T13:30:00",
                           "Ende":  "2026-12-11T14:15:00",
                           "Sendung":  "Türsteher - Wächter der Nacht"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T13:30:00",
-                          "Ende":  "2026-12-11T13:50:00",
-                          "Sendung":  "Die Casagrandes"
                       },
                       {
                           "Art":  "Serie",
@@ -10323,13 +10393,6 @@
                           "Sendung":  "Panda, Gorilla \u0026 Co."
                       },
                       {
-                          "Art":  "Spielfilm",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T13:50:00",
-                          "Ende":  "2026-12-11T14:50:00",
-                          "Sendung":  "Gilmore Girls"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T13:50:00",
@@ -10356,6 +10419,13 @@
                           "Beginn":  "2026-12-11T13:55:00",
                           "Ende":  "2026-12-11T15:25:00",
                           "Sendung":  "Daheim in den Bergen"
+                      },
+                      {
+                          "Art":  "Spielfilm",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T13:55:00",
+                          "Ende":  "2026-12-11T14:50:00",
+                          "Sendung":  "Gilmore Girls"
                       },
                       {
                           "Art":  "Serie",
@@ -10865,7 +10935,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T15:25:00",
-                          "Ende":  "2026-12-11T15:55:00",
+                          "Ende":  "2026-12-11T15:50:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -10961,6 +11031,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T15:50:00",
+                          "Ende":  "2026-12-11T16:20:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "TLC",
                           "Beginn":  "2026-12-11T15:50:00",
                           "Ende":  "2026-12-11T16:15:00",
@@ -10972,13 +11049,6 @@
                           "Beginn":  "2026-12-11T15:55:00",
                           "Ende":  "2026-12-11T16:50:00",
                           "Sendung":  "CSI: Den Tätern auf der Spur"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T15:55:00",
-                          "Ende":  "2026-12-11T16:20:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -11390,7 +11460,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T17:10:00",
-                          "Ende":  "2026-12-11T17:40:00",
+                          "Ende":  "2026-12-11T17:35:00",
                           "Sendung":  "Die Patrick Star Show"
                       },
                       {
@@ -11548,18 +11618,18 @@
                           "Sendung":  "Die Schlümpfe"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T17:35:00",
+                          "Ende":  "2026-12-11T17:55:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-11T17:40:00",
                           "Ende":  "2026-12-11T18:25:00",
                           "Sendung":  "In den Wald oder in den Keller? Trainieren für den Krisenfall"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T17:40:00",
-                          "Ende":  "2026-12-11T18:00:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -11646,6 +11716,13 @@
                           "Sendung":  "Beutolomäus und der wahre Weihnachtsmann"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T17:55:00",
+                          "Ende":  "2026-12-11T18:20:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "NTV",
                           "Beginn":  "2026-12-11T18:00:00",
@@ -11672,13 +11749,6 @@
                           "Beginn":  "2026-12-11T18:00:00",
                           "Ende":  "2026-12-11T19:00:00",
                           "Sendung":  "SOKO Wien"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T18:00:00",
-                          "Ende":  "2026-12-11T18:25:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Serie",
@@ -11766,6 +11836,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T18:20:00",
+                          "Ende":  "2026-12-11T18:45:00",
+                          "Sendung":  "Willkommen bei den Louds"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "NITRO HD",
                           "Beginn":  "2026-12-11T18:20:00",
                           "Ende":  "2026-12-11T18:50:00",
@@ -11777,13 +11854,6 @@
                           "Beginn":  "2026-12-11T18:25:00",
                           "Ende":  "2026-12-11T19:15:00",
                           "Sendung":  "Border Patrol USA - Einsatz an Mexikos Grenze: Folge 9"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T18:25:00",
-                          "Ende":  "2026-12-11T18:45:00",
-                          "Sendung":  "Willkommen bei den Louds"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -11908,7 +11978,7 @@
                           "Art":  "Krimi",
                           "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T18:55:00",
-                          "Ende":  "2026-12-11T19:20:00",
+                          "Ende":  "2026-12-11T19:15:00",
                           "Sendung":  "K 11 - Kommissare im Einsatz"
                       },
                       {
@@ -11985,7 +12055,7 @@
                           "Art":  "Serie",
                           "Sender":  "Nick/CC+1 HD",
                           "Beginn":  "2026-12-11T19:10:00",
-                          "Ende":  "2026-12-11T19:40:00",
+                          "Ende":  "2026-12-11T19:35:00",
                           "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
@@ -12015,6 +12085,13 @@
                           "Beginn":  "2026-12-11T19:15:00",
                           "Ende":  "2026-12-11T19:45:00",
                           "Sendung":  "\"Görke\" - Gefahr aus der Vape"
+                      },
+                      {
+                          "Art":  "Krimi",
+                          "Sender":  "SAT.1 Gold HD",
+                          "Beginn":  "2026-12-11T19:15:00",
+                          "Ende":  "2026-12-11T19:40:00",
+                          "Sendung":  "K 11 - Kommissare im Einsatz"
                       },
                       {
                           "Art":  "Serie",
@@ -12057,13 +12134,6 @@
                           "Beginn":  "2026-12-11T19:20:00",
                           "Ende":  "2026-12-11T20:00:00",
                           "Sendung":  "Kulturzeit"
-                      },
-                      {
-                          "Art":  "Krimi",
-                          "Sender":  "SAT.1 Gold HD",
-                          "Beginn":  "2026-12-11T19:20:00",
-                          "Ende":  "2026-12-11T19:40:00",
-                          "Sendung":  "K 11 - Kommissare im Einsatz"
                       },
                       {
                           "Art":  "Krimi",
@@ -12129,6 +12199,13 @@
                           "Sendung":  "ALVINNN!!! und die Chipmunks"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Nick/CC+1 HD",
+                          "Beginn":  "2026-12-11T19:35:00",
+                          "Ende":  "2026-12-11T20:00:00",
+                          "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
                           "Art":  "Dokumentation",
                           "Sender":  "arte HD",
                           "Beginn":  "2026-12-11T19:40:00",
@@ -12141,13 +12218,6 @@
                           "Beginn":  "2026-12-11T19:40:00",
                           "Ende":  "2026-12-11T20:15:00",
                           "Sendung":  "K 11 - Kommissare im Einsatz"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Nick/CC+1 HD",
-                          "Beginn":  "2026-12-11T19:40:00",
-                          "Ende":  "2026-12-11T20:00:00",
-                          "Sendung":  "SpongeBob Schwammkopf"
                       },
                       {
                           "Art":  "Serie",
@@ -12211,6 +12281,13 @@
                           "Beginn":  "2026-12-11T20:00:00",
                           "Ende":  "2026-12-11T20:15:00",
                           "Sendung":  "SpongeBob Schwammkopf"
+                      },
+                      {
+                          "Art":  "Dokumentation",
+                          "Sender":  "Welt der Wunder",
+                          "Beginn":  "2026-12-11T20:10:00",
+                          "Ende":  "2026-12-11T20:15:00",
+                          "Sendung":  "Künstlicher Winterschlaf ebnet den Weg zum Mars"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -12321,7 +12398,7 @@
                           "Art":  "Spielfilm",
                           "Sender":  "Pro7 Deutschland HD",
                           "Beginn":  "2026-12-11T20:15:00",
-                          "Ende":  "2026-12-11T23:30:00",
+                          "Ende":  "2026-12-11T23:20:00",
                           "Sendung":  "Dune"
                       },
                       {
@@ -12419,7 +12496,7 @@
                           "Art":  "Serie",
                           "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T20:45:00",
-                          "Ende":  "2026-12-11T21:10:00",
+                          "Ende":  "2026-12-11T21:15:00",
                           "Sendung":  "K11 - Die neuen Fälle"
                       },
                       {
@@ -12501,16 +12578,9 @@
                       },
                       {
                           "Art":  "Serie",
-                          "Sender":  "SAT.1 Gold HD",
-                          "Beginn":  "2026-12-11T21:10:00",
-                          "Ende":  "2026-12-11T21:40:00",
-                          "Sendung":  "K11 - Die neuen Fälle"
-                      },
-                      {
-                          "Art":  "Serie",
                           "Sender":  "Sixx HD",
                           "Beginn":  "2026-12-11T21:10:00",
-                          "Ende":  "2026-12-11T22:10:00",
+                          "Ende":  "2026-12-11T22:05:00",
                           "Sendung":  "Verpfuscht - Ein Fall für die Beauty Docs"
                       },
                       {
@@ -12547,6 +12617,13 @@
                           "Beginn":  "2026-12-11T21:15:00",
                           "Ende":  "2026-12-11T22:10:00",
                           "Sendung":  "Steel Buddies - Stahlharte Geschäfte"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "SAT.1 Gold HD",
+                          "Beginn":  "2026-12-11T21:15:00",
+                          "Ende":  "2026-12-11T21:40:00",
+                          "Sendung":  "K11 - Die neuen Fälle"
                       },
                       {
                           "Art":  "Serie",
@@ -12669,6 +12746,13 @@
                       },
                       {
                           "Art":  "Serie",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T22:05:00",
+                          "Ende":  "2026-12-11T22:55:00",
+                          "Sendung":  "Verpfuscht - Ein Fall für die Beauty Docs"
+                      },
+                      {
+                          "Art":  "Serie",
                           "Sender":  "zdf_neo HD",
                           "Beginn":  "2026-12-11T22:05:00",
                           "Ende":  "2026-12-11T23:10:00",
@@ -12680,13 +12764,6 @@
                           "Beginn":  "2026-12-11T22:10:00",
                           "Ende":  "2026-12-11T22:40:00",
                           "Sendung":  "Elainas Reise"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T22:10:00",
-                          "Ende":  "2026-12-11T23:00:00",
-                          "Sendung":  "Verpfuscht - Ein Fall für die Beauty Docs"
                       },
                       {
                           "Art":  "Serie",
@@ -12818,8 +12895,15 @@
                           "Art":  "Serie",
                           "Sender":  "SAT.1 Gold HD",
                           "Beginn":  "2026-12-11T22:40:00",
-                          "Ende":  "2026-12-11T23:35:00",
+                          "Ende":  "2026-12-11T23:40:00",
                           "Sendung":  "Auf Streife"
+                      },
+                      {
+                          "Art":  "Serie",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T22:55:00",
+                          "Ende":  "2026-12-11T23:50:00",
+                          "Sendung":  "Verpfuscht - Ein Fall für die Beauty Docs"
                       },
                       {
                           "Art":  "Dokumentation",
@@ -12848,13 +12932,6 @@
                           "Beginn":  "2026-12-11T23:00:00",
                           "Ende":  "2026-12-11T23:25:00",
                           "Sendung":  "Ritas Welt"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T23:00:00",
-                          "Ende":  "2026-12-11T23:55:00",
-                          "Sendung":  "Verpfuscht - Ein Fall für die Beauty Docs"
                       },
                       {
                           "Art":  "Serie",
@@ -12934,6 +13011,13 @@
                           "Sendung":  "Peter und Paul"
                       },
                       {
+                          "Art":  "Spielfilm",
+                          "Sender":  "Pro7 Deutschland HD",
+                          "Beginn":  "2026-12-11T23:20:00",
+                          "Ende":  "2026-12-12T01:30:00",
+                          "Sendung":  "Riddick - Chroniken eines Kriegers"
+                      },
+                      {
                           "Art":  "Serie",
                           "Sender":  "RTLup HD",
                           "Beginn":  "2026-12-11T23:25:00",
@@ -12962,13 +13046,6 @@
                           "Sendung":  "Kurzstrecke mit Pierre M. Krause"
                       },
                       {
-                          "Art":  "Spielfilm",
-                          "Sender":  "Pro7 Deutschland HD",
-                          "Beginn":  "2026-12-11T23:30:00",
-                          "Ende":  "2026-12-12T01:45:00",
-                          "Sendung":  "Riddick - Chroniken eines Kriegers"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "WELT HD",
                           "Beginn":  "2026-12-11T23:30:00",
@@ -12976,18 +13053,18 @@
                           "Sendung":  "Border Patrol Südamerika"
                       },
                       {
-                          "Art":  "Krimi",
-                          "Sender":  "SAT.1 Gold HD",
-                          "Beginn":  "2026-12-11T23:35:00",
-                          "Ende":  "2026-12-12T00:00:00",
-                          "Sendung":  "K 11 - Kommissare im Einsatz"
-                      },
-                      {
                           "Art":  "Serie",
                           "Sender":  "N24 Doku HD",
                           "Beginn":  "2026-12-11T23:35:00",
                           "Ende":  "2026-12-12T00:05:00",
                           "Sendung":  "Border Patrol Südamerika"
+                      },
+                      {
+                          "Art":  "Krimi",
+                          "Sender":  "SAT.1 Gold HD",
+                          "Beginn":  "2026-12-11T23:40:00",
+                          "Ende":  "2026-12-12T00:00:00",
+                          "Sendung":  "K 11 - Kommissare im Einsatz"
                       },
                       {
                           "Art":  "Serie",
@@ -13004,6 +13081,13 @@
                           "Sendung":  "Eine Elfe zu Weihnachten"
                       },
                       {
+                          "Art":  "Serie",
+                          "Sender":  "Sixx HD",
+                          "Beginn":  "2026-12-11T23:50:00",
+                          "Ende":  "2026-12-12T00:40:00",
+                          "Sendung":  "Verpfuscht - Ein Fall für die Beauty Docs"
+                      },
+                      {
                           "Art":  "Krimi",
                           "Sender":  "Das Erste HD",
                           "Beginn":  "2026-12-11T23:55:00",
@@ -13016,13 +13100,6 @@
                           "Beginn":  "2026-12-11T23:55:00",
                           "Ende":  "2026-12-12T00:55:00",
                           "Sendung":  "Rizzoli \u0026 Isles"
-                      },
-                      {
-                          "Art":  "Serie",
-                          "Sender":  "Sixx HD",
-                          "Beginn":  "2026-12-11T23:55:00",
-                          "Ende":  "2026-12-12T00:50:00",
-                          "Sendung":  "Verpfuscht - Ein Fall für die Beauty Docs"
                       }
                   ]
 }
